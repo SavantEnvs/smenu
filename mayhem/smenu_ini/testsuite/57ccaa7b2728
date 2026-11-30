@@ -1,0 +1,16 @@
+[colors]
+method=ansi
+include=b
+exclude=r
+cursor=0/2
+tag=1/2,u
+bar=7/4,b
+search_field=0/6
+search_text=7/6,bu
+match_field=1
+match_text=7/4
+search_err_field=1
+search_err_text=1,r
+noscroll=1
+shift=2
+message=0/3

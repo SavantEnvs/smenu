@@ -1,0 +1,11 @@
+project: savantenvs/smenu
+target: smenu_subst
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/smenu_subst/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/smenu_pty_afl subst @@
+    afl: true
+    timeout: 5

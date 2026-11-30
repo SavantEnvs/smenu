@@ -1,0 +1,5 @@
+[misc]
+default_search_method=fuzzy
+[colors]
+method=classic
+cursor=r

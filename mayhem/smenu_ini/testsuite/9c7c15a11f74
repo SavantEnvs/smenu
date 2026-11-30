@@ -1,0 +1,7 @@
+; comment
+[misc]
+default_search_method=prefix
+[window]
+lines=0
+[limits]
+word_length=1

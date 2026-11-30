@@ -1,0 +1,8 @@
+[timers]
+search=20
+help=30
+window=10
+direct_access=6
+forgotten=900
+[mouse]
+double_click_delay=200

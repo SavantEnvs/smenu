@@ -1,0 +1,6 @@
+[window]
+lines=3
+[limits]
+word_length=8
+words=5
+columns=2
